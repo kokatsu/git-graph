@@ -440,6 +440,7 @@ mod tests {
             branch_order: BranchOrder::ShortestFirst(true),
             branches: BranchSettings::from(BranchSettingsDef::simple()).unwrap(),
             merge_patterns: MergePatterns::default(),
+            highlight_head: None,
         });
         let graph = Builder::new()
             .with_repository(repo)

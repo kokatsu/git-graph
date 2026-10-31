@@ -368,8 +368,7 @@ dependencies = [
 [[package]]
 name = "gleisbau"
 version = "0.7.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08268b2d8974e9c41dd009af4f80fef5356980fede47edc5a7572274a371904a"
+source = "git+https://github.com/kokatsu/gleisbau?rev=ccc16632e6af4b94706de49c33bc8e0dacf188a7#ccc16632e6af4b94706de49c33bc8e0dacf188a7"
 dependencies = [
  "atty",
  "chrono",
